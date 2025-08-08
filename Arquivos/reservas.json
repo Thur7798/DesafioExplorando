@@ -1,0 +1,38 @@
+[
+  {
+    "Hospedes": [
+      {
+        "Nome": "Arthut",
+        "Sobrenome": "Costa"
+      },
+      {
+        "Nome": "Mc guime",
+        "Sobrenome": ""
+      }
+    ],
+    "suite": {
+      "TipoSuite": "14",
+      "Capacidade": 10,
+      "ValorDiaria": 5.5
+    },
+    "DiasReservados": 10
+  },
+  {
+    "Hospedes": [
+      {
+        "Nome": "Luiz",
+        "Sobrenome": "Bueno"
+      },
+      {
+        "Nome": "Karol",
+        "Sobrenome": "Bianchini"
+      }
+    ],
+    "suite": {
+      "TipoSuite": "69",
+      "Capacidade": 2,
+      "ValorDiaria": 10.0
+    },
+    "DiasReservados": 5
+  }
+]

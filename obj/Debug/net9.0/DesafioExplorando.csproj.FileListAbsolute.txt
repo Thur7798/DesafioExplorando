@@ -1,0 +1,17 @@
+D:\Documentos\DesafioExplorando\bin\Debug\net9.0\DesafioExplorando.exe
+D:\Documentos\DesafioExplorando\bin\Debug\net9.0\DesafioExplorando.deps.json
+D:\Documentos\DesafioExplorando\bin\Debug\net9.0\DesafioExplorando.runtimeconfig.json
+D:\Documentos\DesafioExplorando\bin\Debug\net9.0\DesafioExplorando.dll
+D:\Documentos\DesafioExplorando\bin\Debug\net9.0\DesafioExplorando.pdb
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.AssemblyInfoInputs.cache
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.AssemblyInfo.cs
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.csproj.CoreCompileInputs.cache
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.dll
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\refint\DesafioExplorando.dll
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.pdb
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.genruntimeconfig.cache
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\ref\DesafioExplorando.dll
+D:\Documentos\DesafioExplorando\bin\Debug\net9.0\Newtonsoft.Json.dll
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioExplorando.csproj.AssemblyReference.cache
+D:\Documentos\DesafioExplorando\obj\Debug\net9.0\DesafioE.E3C3536E.Up2Date

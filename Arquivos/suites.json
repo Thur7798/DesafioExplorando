@@ -1,0 +1,17 @@
+[
+  {
+    "TipoSuite": "14",
+    "Capacidade": 10,
+    "ValorDiaria": 5.5
+  },
+  {
+    "TipoSuite": "69",
+    "Capacidade": 2,
+    "ValorDiaria": 10.0
+  },
+  {
+    "TipoSuite": "Solo",
+    "Capacidade": 1,
+    "ValorDiaria": 5.0
+  }
+]
